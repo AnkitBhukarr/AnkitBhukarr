@@ -54,7 +54,7 @@ I'm a third-year Electronics and Communication Engineering student at **NIT Hami
 | Project | What it does | Tech Stack |
 | --- | --- | --- |
 | [CampusCart](https://github.com/AnkitBhukarr/E-Commerce-Store) | Multi-shop marketplace with four user roles, atomic stock reservations, and idempotent checkout. | React · Node.js · Express · MongoDB |
-| [InterviewIQ](https://interview-iq-341474411884.asia-south1.run.app/login) | AI mock-interview platform with role-aware questions, structured feedback, and practice mode. | React · TypeScript · Node.js · Express · MongoDB |
+| [InterviewIQ](https://interviewiq-prep.vercel.app) | AI mock-interview platform with role-aware questions, structured feedback, and practice mode. | React · TypeScript · Node.js · Express · MongoDB |
 | [CareerForge Pro](https://github.com/AnkitBhukarr/ATS-Proof-Resume-Generator) | Resume platform with job-description analysis, ATS scoring, and Stripe payments. | React · Node.js · Redux Toolkit · MongoDB |
 
 ## 🏆 Highlights
